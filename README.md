@@ -1,6 +1,6 @@
 Hi, I'm Lalit Kumar Shukla 👋
 
-💻 Aspiring Software Developer
+💻 Future Software Developer
 
 I'm a B.Tech Computer Science student passionate about programming and building web applications.
 
